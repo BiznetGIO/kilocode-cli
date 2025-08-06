@@ -8,7 +8,7 @@
 const { spawn } = require('child_process');
 const path = require('path');
 
-const JURIKO_PATH = path.join(__dirname, '..', 'dist', 'index.js');
+const KALICODE_PATH = path.join(__dirname, '..', 'dist', 'index.js');
 
 async function testResponseStyle(mode, testMessage) {
   console.log(`\n🧪 Testing ${mode.toUpperCase()} mode:`);
@@ -16,7 +16,7 @@ async function testResponseStyle(mode, testMessage) {
   console.log('─'.repeat(50));
 
   return new Promise((resolve, reject) => {
-    const args = ['node', JURIKO_PATH];
+    const args = ['node', KALICODE_PATH];
     
     if (mode === 'concise') {
       args.push('--concise');
@@ -30,7 +30,7 @@ async function testResponseStyle(mode, testMessage) {
         ...process.env,
         // Use a test API key or mock
         ANTHROPIC_API_KEY: process.env.ANTHROPIC_API_KEY || 'test-key',
-        JURIKO_TEST_MODE: 'true'
+        KALICODE_TEST_MODE: 'true'
       }
     });
 
@@ -78,7 +78,7 @@ async function testResponseStyle(mode, testMessage) {
 }
 
 async function runTests() {
-  console.log('🚀 JURIKO CLI Response Style Testing');
+  console.log('🚀 KALICODE CLI Response Style Testing');
   console.log('Testing concise vs verbose response modes...\n');
 
   const testMessages = [

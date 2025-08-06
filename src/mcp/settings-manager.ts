@@ -10,12 +10,12 @@ export class MCPSettingsManager {
 
   constructor() {
     const homeDir = os.homedir();
-    const jurikoDir = path.join(homeDir, '.juriko');
-    this.settingsPath = path.join(jurikoDir, 'mcp-settings.json');
-    
-    // Ensure .juriko directory exists
-    if (!fs.existsSync(jurikoDir)) {
-      fs.mkdirSync(jurikoDir, { recursive: true });
+    const kalicodeDir = path.join(homeDir, '.kalicode');
+    this.settingsPath = path.join(kalicodeDir, 'mcp-settings.json');
+
+    // Ensure .kalicode directory exists
+    if (!fs.existsSync(kalicodeDir)) {
+      fs.mkdirSync(kalicodeDir, { recursive: true });
     }
   }
 

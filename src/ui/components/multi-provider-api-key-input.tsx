@@ -142,7 +142,7 @@ export const MultiProviderApiKeyInput: React.FC<MultiProviderApiKeyInputProps> =
 
       <Box marginBottom={1}>
         <Text color={saveKey ? 'green' : 'gray'}>
-          {saveKey ? '✓' : '○'} Save API key to ~/.juriko/user-settings.json
+          {saveKey ? '✓' : '○'} Save API key to ~/.kalicode/user-settings.json
         </Text>
         <Text color="gray"> (Press Tab to toggle)</Text>
       </Box>

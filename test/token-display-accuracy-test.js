@@ -29,7 +29,7 @@ async function testTokenDisplayAccuracy() {
     const testMessages = [
       {
         role: 'system',
-        content: 'You are JURIKO CLI, an AI assistant that helps with file editing, coding tasks, and system operations.'
+        content: 'You are KALICODE CLI, an AI assistant that helps with file editing, coding tasks, and system operations.'
       },
       {
         role: 'user',

@@ -57,12 +57,12 @@ async function testCondenseThresholdConfig() {
     console.log('\n4. Testing Environment Variable Override:');
     
     // Set environment variable
-    process.env.JURIKO_CONDENSE_THRESHOLD = '85';
+    process.env.KALICODE_CONDENSE_THRESHOLD = '85';
     const envThreshold = await getCondenseThresholdWithEnv();
     console.log(`   Environment variable (85%) -> Got ${envThreshold}%: ${envThreshold === 85 ? '✅' : '❌'}`);
     
     // Clean up environment variable
-    delete process.env.JURIKO_CONDENSE_THRESHOLD;
+    delete process.env.KALICODE_CONDENSE_THRESHOLD;
     
     // Test 5: Functional testing with different thresholds
     console.log('\n5. Testing Functional Behavior:');
@@ -101,7 +101,7 @@ async function testCondenseThresholdConfig() {
     console.log('\n7. Configuration Summary:');
     console.log('   ✅ Default threshold: 75%');
     console.log('   ✅ User-configurable via settings file');
-    console.log('   ✅ Environment variable override (JURIKO_CONDENSE_THRESHOLD)');
+    console.log('   ✅ Environment variable override (KALICODE_CONDENSE_THRESHOLD)');
     console.log('   ✅ Input validation (0-100%)');
     console.log('   ✅ Async and sync versions available');
     console.log('   ✅ Functional behavior verified');

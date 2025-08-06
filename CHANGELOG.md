@@ -11,7 +11,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - **Code Reference System**: Clickable file references with VSCode integration
   - `--enable-code-references`: Enable clickable file references (default: enabled)
   - `--disable-code-references`: Disable clickable file references
-  - `JURIKO_ENABLE_CODE_REFERENCES`: Environment variable to control code references
+  - `KALICODE_ENABLE_CODE_REFERENCES`: Environment variable to control code references
 - **CodeReferenceManager**: Intelligent file reference detection and link generation
 - **VSCode Integration**: Direct navigation to files and specific line numbers
 - **Automatic Enhancement**: Tool outputs automatically include clickable references
@@ -35,7 +35,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - **Multi-Tool Batching**: Parallel execution of independent tools for improved performance
   - `--enable-batching`: Enable parallel execution of independent tools
   - `--disable-batching`: Disable parallel execution (use sequential execution)
-  - `JURIKO_ENABLE_BATCHING`: Environment variable to control batching
+  - `KALICODE_ENABLE_BATCHING`: Environment variable to control batching
 - **BatchToolExecutor**: Intelligent tool dependency analysis and parallel execution
 - **Performance Improvements**: Up to 40% faster execution when multiple independent tools are used
 - **Smart Dependency Detection**: Automatic categorization of tools by type (read/write/compute/network/bash)
@@ -108,8 +108,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
   - Markdown Enhancement: Enhanced code blocks with reference links
   - CLI Flag: `--enable-code-references` for beta feature control
 - **User Configuration System**: Persistent user settings management
-  - Persistent Settings: `~/.juriko/user-settings.json` for user preferences
-  - Settings Management: CLI commands (`juriko config show/set/reset`, `juriko settings`)
+  - Persistent Settings: `~/.kalicode/user-settings.json` for user preferences
+  - Settings Management: CLI commands (`kalicode config show/set/reset`, `kalicode settings`)
   - Merge Protection: Fixed critical bug preventing data loss during setting updates
   - Environment Overrides: Support for environment variable configuration
 - **Security Enhancement Framework**: Comprehensive security validation and control
@@ -136,7 +136,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Enhanced
 - **Token Management**: Extended token counter with model-specific limits and threshold monitoring
-- **Agent System**: Enhanced JurikoAgent with automatic token monitoring and condensing capabilities
+- **Agent System**: Enhanced KalicodeAgent with automatic token monitoring and condensing capabilities
 - **Tool System**: Added condense tool with confirmation workflow integration
 - **User Experience**: Clear visual feedback when condensing occurs with token count reduction display
 
@@ -170,7 +170,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
   - Better user guidance during operations
 
 ### Enhanced
-- **Input Handling**: Improved input handlers in both JurikoAgent and MultiLLMAgent modes
+- **Input Handling**: Improved input handlers in both KalicodeAgent and MultiLLMAgent modes
 - **User Experience**: Better visual feedback and control during long-running operations
 - **Documentation**: Added comprehensive feature documentation in `docs/STOP_CONVERSATION_FEATURE.md`
 

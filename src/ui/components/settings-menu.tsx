@@ -183,7 +183,7 @@ export const SettingsMenu: React.FC<SettingsMenuProps> = ({ onClose }) => {
 
   return (
     <Box flexDirection="column" padding={1} borderStyle="round" borderColor="blue">
-      <Text color="blue" bold>⚙️  JURIKO Settings</Text>
+      <Text color="blue" bold>⚙️  KALICODE Settings</Text>
       <Newline />
       
       {menuItems.map((item, index) => (
@@ -217,7 +217,7 @@ export const SettingsMenu: React.FC<SettingsMenuProps> = ({ onClose }) => {
         <Text color="gray">  • Multi-Tool Batching: Execute multiple tools in parallel</Text>
         <Text color="gray">  • Code References: Clickable file links in VSCode</Text>
         <Newline />
-        <Text color="cyan">Settings saved to: ~/.juriko/user-settings.json</Text>
+        <Text color="cyan">Settings saved to: ~/.kalicode/user-settings.json</Text>
       </Box>
     </Box>
   );

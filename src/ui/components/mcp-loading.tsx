@@ -149,7 +149,7 @@ export default function MCPLoading({ onComplete, onError }: MCPLoadingProps) {
     <Box flexDirection="column" padding={1}>
       <Box marginBottom={1}>
         <Text bold color="cyan">
-          🔧 JURIKO - Initializing MCP System
+          🔧 KALICODE - Initializing MCP System
         </Text>
       </Box>
       
