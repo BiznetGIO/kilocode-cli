@@ -305,7 +305,7 @@ export class MultiLLMAgent extends EventEmitter {
   }
 
   private getResponseStyleFromEnv(): ResponseStyle {
-    const styleEnv = process.env.JURIKO_RESPONSE_STYLE;
+    const styleEnv = process.env.KALICODE_RESPONSE_STYLE;
     
     switch (styleEnv) {
       case 'concise':
@@ -318,7 +318,7 @@ export class MultiLLMAgent extends EventEmitter {
   }
 
   private getSecurityLevelFromEnv(): 'low' | 'medium' | 'high' {
-    const level = process.env.JURIKO_SECURITY_LEVEL;
+    const level = process.env.KALICODE_SECURITY_LEVEL;
     if (level === 'low' || level === 'medium' || level === 'high') {
       return level;
     }
@@ -326,12 +326,12 @@ export class MultiLLMAgent extends EventEmitter {
   }
 
   private getBatchingEnabledFromEnv(): boolean {
-    const enabled = process.env.JURIKO_ENABLE_BATCHING?.toLowerCase();
+    const enabled = process.env.KALICODE_ENABLE_BATCHING?.toLowerCase();
     return enabled === 'true' || enabled === '1';
   }
 
   private getCodeReferencesEnabledFromEnv(): boolean {
-    const enabled = process.env.JURIKO_ENABLE_CODE_REFERENCES?.toLowerCase();
+    const enabled = process.env.KALICODE_ENABLE_CODE_REFERENCES?.toLowerCase();
     return enabled !== 'false' && enabled !== '0'; // Default to true unless explicitly disabled
   }
 
@@ -1167,7 +1167,7 @@ export class MultiLLMAgent extends EventEmitter {
           if (systemMsg?.content) {
             return typeof systemMsg.content === 'string' ? systemMsg.content : JSON.stringify(systemMsg.content);
           }
-          return "You are JURIKO CLI, an AI assistant that helps with file editing, coding tasks, and system operations.";
+          return "You are KALICODE CLI, an AI assistant that helps with file editing, coding tasks, and system operations.";
         })()
       }
     );

@@ -51,7 +51,7 @@ async function testTokenCountingIssue() {
     // Test 3: Simulate conversation growth
     console.log('\n3. Testing Conversation Growth Simulation:');
     const mockMessages = [
-      { role: 'system', content: 'You are JURIKO CLI, an AI assistant.' },
+      { role: 'system', content: 'You are KALICODE CLI, an AI assistant.' },
       { role: 'user', content: 'Hello, can you help me with a complex task?' },
       { role: 'assistant', content: 'I\'d be happy to help! What do you need assistance with?' },
       { role: 'user', content: 'I need to create multiple files and run several commands.' },

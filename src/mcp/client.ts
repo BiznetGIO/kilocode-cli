@@ -23,7 +23,7 @@ export class JurikoMCPClient {
       logger.info(`Connecting to MCP server: ${serverName} (${config.type})`);
 
       const client = new MCPClient({
-        name: 'juriko-cli',
+        name: 'kalicode-cli',
         version: '1.0.0'
       });
 

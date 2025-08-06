@@ -1,10 +1,10 @@
-# Response Style Feature - JURIKO CLI
+# Response Style Feature - KALICODE CLI
 
 This document describes the new response style feature that provides concise communication modes inspired by Claude Code patterns.
 
 ## Overview
 
-The Response Style feature allows users to control the verbosity and communication style of JURIKO CLI responses, enabling more efficient interactions for different use cases.
+The Response Style feature allows users to control the verbosity and communication style of KALICODE CLI responses, enabling more efficient interactions for different use cases.
 
 ## Features
 
@@ -32,13 +32,13 @@ The Response Style feature allows users to control the verbosity and communicati
 
 ```bash
 # Enable concise mode
-juriko --concise
+kalicode --concise
 
-# Enable verbose mode  
-juriko --verbose
+# Enable verbose mode
+kalicode --verbose
 
 # Default balanced mode
-juriko
+kalicode
 
 # Test response formatting
 npm run test:response-style
@@ -48,9 +48,9 @@ npm run test:response-style
 
 ```bash
 # Set security validation level
-juriko --security-level low     # Basic validation
-juriko --security-level medium  # Standard validation (default)
-juriko --security-level high    # Strict validation with malicious code detection
+kalicode --security-level low     # Basic validation
+kalicode --security-level medium  # Standard validation (default)
+kalicode --security-level high    # Strict validation with malicious code detection
 ```
 
 ## Implementation Details
@@ -146,19 +146,19 @@ npm run build
 npm run typecheck
 
 # Test different modes
-juriko --concise
-juriko --verbose
-juriko --security-level high
+kalicode --concise
+kalicode --verbose
+kalicode --security-level high
 ```
 
 ## Environment Variables
 
 ```bash
 # Set response style
-export JURIKO_RESPONSE_STYLE=concise|verbose|balanced
+export KALICODE_RESPONSE_STYLE=concise|verbose|balanced
 
 # Set security level
-export JURIKO_SECURITY_LEVEL=low|medium|high
+export KALICODE_SECURITY_LEVEL=low|medium|high
 ```
 
 ## Benefits
@@ -211,7 +211,7 @@ export JURIKO_SECURITY_LEVEL=low|medium|high
 ### Debug Commands
 ```bash
 # Check current configuration
-juriko --help
+kalicode --help
 
 # Test response formatting
 node examples/test-concise-mode.js
@@ -220,4 +220,4 @@ node examples/test-concise-mode.js
 npm run build && npm run typecheck
 ```
 
-This feature brings JURIKO CLI closer to Claude Code's efficient communication patterns while maintaining flexibility for different user needs.
+This feature brings KALICODE CLI closer to Claude Code's efficient communication patterns while maintaining flexibility for different user needs.

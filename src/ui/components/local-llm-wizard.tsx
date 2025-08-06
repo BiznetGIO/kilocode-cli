@@ -285,7 +285,7 @@ export const LocalLLMWizard: React.FC<LocalLLMWizardProps> = ({
 
             <Box marginTop={1} marginBottom={1}>
               <Text color={saveConfig ? 'green' : 'gray'}>
-                {saveConfig ? '✓' : '○'} Save configuration to ~/.juriko/user-settings.json
+                {saveConfig ? '✓' : '○'} Save configuration to ~/.kalicode/user-settings.json
               </Text>
               <Text color="gray"> (Press Tab to toggle)</Text>
             </Box>

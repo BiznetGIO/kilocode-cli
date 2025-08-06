@@ -162,9 +162,9 @@ async function runTests() {
     await testDependencyDetection();
     
     console.log('\n🎯 All tests completed successfully!');
-    console.log('\n💡 To enable batching in juriko-cli, use:');
-    console.log('   juriko --enable-batching');
-    console.log('   or set JURIKO_ENABLE_BATCHING=true');
+    console.log('\n💡 To enable batching in kalicode-cli, use:');
+    console.log('   kalicode --enable-batching');
+    console.log('   or set KALICODE_ENABLE_BATCHING=true');
     
   } catch (error) {
     console.error('\n❌ Test suite failed:', error.message);

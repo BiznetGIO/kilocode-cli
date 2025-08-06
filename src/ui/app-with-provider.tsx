@@ -109,7 +109,7 @@ export default function AppWithProvider({ agent: initialAgent }: Props) {
   useEffect(() => {
     if (appState === 'ready' && !hasShownWelcome) {
       logger.clear();
-      cfonts.say("#JURIKO", {
+      cfonts.say("#KALICODE", {
         font: "block",
         align: "left",
         colors: ["magenta", "gray"],
@@ -124,7 +124,7 @@ export default function AppWithProvider({ agent: initialAgent }: Props) {
       logger.info("Tips for getting started:");
       logger.info("1. Ask questions, edit files, or run commands.");
       logger.info("2. Be specific for the best results.");
-      logger.info("3. Create JURIKO.md files to customize your interactions with JURIKO.");
+      logger.info("3. Create KALICODE.md files to customize your interactions with KALICODE.");
       logger.info("4. /help for more information.");
       logger.info("");
       
@@ -256,7 +256,7 @@ export default function AppWithProvider({ agent: initialAgent }: Props) {
   if (appState === 'loading') {
     return (
       <Box padding={1}>
-        <Text color="cyan">🔧 Loading JURIKO...</Text>
+        <Text color="cyan">🔧 Loading KALICODE...</Text>
       </Box>
     );
   }

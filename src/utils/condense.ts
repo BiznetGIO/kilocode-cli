@@ -33,7 +33,7 @@ export async function condenseConversation(
   const {
     maxMessagesToKeep = 3,
     customCondensePrompt,
-    systemPrompt = "You are JURIKO CLI, an AI assistant that helps with file editing, coding tasks, and system operations.",
+    systemPrompt = "You are KALICODE CLI, an AI assistant that helps with file editing, coding tasks, and system operations.",
     taskId,
     isAutomaticTrigger = false
   } = options;

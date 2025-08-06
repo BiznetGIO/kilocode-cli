@@ -52,7 +52,7 @@ export class JurikoClient {
   constructor(apiKey: string, model?: string, baseURL?: string) {
     this.client = new OpenAI({
       apiKey,
-      baseURL: baseURL || process.env.JURIKO_BASE_URL || "https://api.x.ai/v1",
+      baseURL: baseURL || process.env.KALICODE_BASE_URL || "https://api.x.ai/v1",
       timeout: 360000,
     });
     if (model) {

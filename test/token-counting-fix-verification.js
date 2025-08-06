@@ -61,7 +61,7 @@ async function testTokenCountingFixes() {
     // Test 4: Simulate conversation with tool calls to verify token counting
     console.log('\n4. Testing Conversation Token Counting:');
     const mockMessages = [
-      { role: 'system', content: 'You are JURIKO CLI, an AI assistant that helps with file editing, coding tasks, and system operations.' },
+      { role: 'system', content: 'You are KALICODE CLI, an AI assistant that helps with file editing, coding tasks, and system operations.' },
       { role: 'user', content: 'Hello, can you help me create a React component?' },
       { role: 'assistant', content: 'I\'d be happy to help you create a React component! Let me first check your project structure.', tool_calls: [
         {
